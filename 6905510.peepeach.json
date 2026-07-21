@@ -1,0 +1,120 @@
+[{
+  "_id": {
+    "$oid": "6a585cdf7b43e3bda55962c2"
+  },
+  "id": 1302,
+  "productName": "CryingCenter Fallen Flowers Hoodie",
+  "description": "Hoodie",
+  "categoryId": "Hoodie",
+  "variants": "S",
+  "price": 1959,
+  "status": "Availble for sale"
+},
+{
+  "_id": {
+    "$oid": "6a585cdf7b43e3bda55962c3"
+  },
+  "id": 1303,
+  "productName": "CryingCenter Patchwork Hoodie",
+  "description": "Hoodie",
+  "categoryId": "Hoodie",
+  "variants": "S",
+  "price": 1704,
+  "status": "Availble for sale"
+},
+{
+  "_id": {
+    "$oid": "6a585cdf7b43e3bda55962c4"
+  },
+  "id": 1304,
+  "productName": "CryingCenter Firework Hoodie",
+  "description": " Hoodie",
+  "categoryId": " Hoodie ",
+  "variants": "S",
+  "price": 1959,
+  "status": "Availble for sale"
+},
+{
+  "_id": {
+    "$oid": "6a585cdf7b43e3bda55962c5"
+  },
+  "id": 1305,
+  "productName": "CryingCenter Crying All Day Hoodie",
+  "description": "Hoodie ",
+  "categoryId": "Hoodie ",
+  "variants": "S",
+  "price": 1820,
+  "status": "Availble for sale"
+},
+{
+  "_id": {
+    "$oid": "6a585cdf7b43e3bda55962c6"
+  },
+  "id": 1306,
+  "productName": "CryingCenter Summer Pink Sun",
+  "description": " summer",
+  "categoryId": "summer",
+  "variants": "S",
+  "price": 1189,
+  "status": "Availble for sale"
+},
+{
+  "_id": {
+    "$oid": "6a585cdf7b43e3bda55962c7"
+  },
+  "id": 1307,
+  "productName": "CryingCenter Apple Graffiti Long Sleeve T-Shirt",
+  "description": "Sweater",
+  "categoryId": "Sweater",
+  "variants": "S",
+  "price": 1287,
+  "status": " Availble for sale"
+},
+{
+  "_id": {
+    "$oid": "6a585cdf7b43e3bda55962c8"
+  },
+  "id": 1308,
+  "productName": "CryingCenter  Jelly Stars Long Sleeve T-Shirt",
+  "description": "Sweater",
+  "categoryId": " Sweaters",
+  "variants": "S",
+  "price": 1049,
+  "status": " Availble for sale"
+},
+{
+  "_id": {
+    "$oid": "6a585cdf7b43e3bda55962c9"
+  },
+  "id": 1309,
+  "productName": "CryingCenter Sailing Sunscreen T-Shirt",
+  "description": " summer",
+  "categoryId": "summer",
+  "variants": "S",
+  "price": 1189,
+  "status": "Availble for sale"
+},
+{
+  "_id": {
+    "$oid": "6a585cdf7b43e3bda55962ca"
+  },
+  "id": 1310,
+  "productName": "CryingCenter 3C Apple Striped Long Sleeve T-Shirt",
+  "description": "Sweater",
+  "categoryId": " Sweaters",
+  "variants": "S",
+  "price": 1213,
+  "status": " Availble for sale"
+},
+{
+  "_id": {
+    "$oid": "6a585cdf7b43e3bda55962cb"
+  },
+  "id": 1311,
+  "productName": "CryingCenter  Apple Dot Hoodie",
+  "description": "Hoodie",
+  "categoryId": "Hoodie",
+  "variants": "S",
+  "price": 1959,
+  "status": "Availble for sale"
+}]
